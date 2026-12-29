@@ -1,5 +1,1 @@
-#include <iostream>
-
-int main() {
-    std::cout << "Hello from Zain Ali (8522)\n";
-}
+std::cout << "Welcome to Lab 3 - Zain Ali (8522)\n";
